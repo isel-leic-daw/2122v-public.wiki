@@ -18,6 +18,6 @@ The format should be:
 - G11 - available, edit with student numbers. After your repo is created, add the link to it.
 - G12 - available, edit with student numbers. After your repo is created, add the link to it.
 - G13 - available, edit with student numbers. After your repo is created, add the link to it.
-- G14 - available, edit with student numbers. After your repo is created, add the link to it.
+- G14 - 47221, 47232, https://github.com/isel-leic-daw/2022-project-2022-g14
 - G15 - available, edit with student numbers. After your repo is created, add the link to it.
 - G16 - available, edit with student numbers. After your repo is created, add the link to it.
