@@ -8,7 +8,7 @@ The format should be:
 - G01 - available, edit with student numbers. After your repo is created, add the link to it.
 - G02 - available, edit with student numbers. After your repo is created, add the link to it.
 - G03 - available, edit with student numbers. After your repo is created, add the link to it.
-- G04 - available, edit with student numbers. After your repo is created, add the link to it.
+- G04 - 46912, 47217
 - G05 - available, edit with student numbers. After your repo is created, add the link to it.
 - G06 - available, edit with student numbers. After your repo is created, add the link to it.
 - G07 - available, edit with student numbers. After your repo is created, add the link to it.
