@@ -9,7 +9,7 @@ The format should be:
 - G02 - available, edit with student numbers. After your repo is created, add the link to it.
 - G03 - available, edit with student numbers. After your repo is created, add the link to it.
 - G04 - 46912 47217 https://github.com/isel-leic-daw/project-g4
-- G05 - available, edit with student numbers. After your repo is created, add the link to it.
+- G05 - 46039, 46061, 46086 https://github.com/isel-leic-daw/2022-project-2022-g05
 - G06 - 47717,47722, https://github.com/isel-leic-daw/2022-project-2022-g06
 - G07 - 50123, 50072, [looking for a person 👀] https://github.com/isel-leic-daw/2022-project-2022-g07
 - G08 - available, edit with student numbers. After your repo is created, add the link to it.
