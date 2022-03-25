@@ -11,7 +11,7 @@ The format should be:
 - G04 - 46912 47217 https://github.com/isel-leic-daw/project-g4
 - G05 - available, edit with student numbers. After your repo is created, add the link to it.
 - G06 - available, edit with student numbers. After your repo is created, add the link to it.
-- G07 - available, edit with student numbers. After your repo is created, add the link to it.
+- G07 - 50123, 50072, [looking for a person 👀] [repo tbd]
 - G08 - available, edit with student numbers. After your repo is created, add the link to it.
 - G09 - available, edit with student numbers. After your repo is created, add the link to it.
 - G10 - available, edit with student numbers. After your repo is created, add the link to it.
