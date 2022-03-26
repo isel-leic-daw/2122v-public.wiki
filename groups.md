@@ -6,7 +6,7 @@ The format should be:
 ```
 
 - G01 - 46029, 46539, 47200; https://github.com/isel-leic-daw/project-g1
-- G02 - available, edit with student numbers. After your repo is created, add the link to it.
+- G02 - 47218, 47262;
 - G03 - 46062 46432 46033 https://github.com/isel-leic-daw/2022-project-2022-g03 
 - G04 - 46912 47217 https://github.com/isel-leic-daw/project-g4
 - G05 - 46039, 46061, 46086 https://github.com/isel-leic-daw/2022-project-2022-g05
