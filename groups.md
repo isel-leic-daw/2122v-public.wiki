@@ -20,4 +20,4 @@ The format should be:
 - G13 - 41431 47576 47594 https://github.com/isel-leic-daw/2022-project-2022-g13
 - G14 - 47221, 47232, https://github.com/isel-leic-daw/2022-project-2022-g14
 - G15 - 46017, 46109, 46934, https://github.com/isel-leic-daw/2022-project-2022-g15
-- G16 - 43597, 44875, 44876 https://github.com/isel-leic-daw/2022-project-2022-g16
+- G16 - 43597 44875 44876 https://github.com/isel-leic-daw/2022-project-2022-g16
