@@ -11,7 +11,7 @@ The format should be:
 - G04 - 46912 47217 https://github.com/isel-leic-daw/project-g4
 - G05 - 46039, 46061, 46086 https://github.com/isel-leic-daw/2022-project-2022-g05
 - G06 - 47717,47722, https://github.com/isel-leic-daw/2022-project-2022-g06
-- G07 - 50123, 50072, 44806 https://github.com/isel-leic-daw/2022-project-2022-g07
+- G07 - 50123, 44806 https://github.com/isel-leic-daw/2022-project-2022-g07
 - G08 - 45836, 46976, https://github.com/isel-leic-daw/2022-project-2022-g08.git
 - G09 - 47193 47256 https://github.com/isel-leic-daw/2022-project-2022-g09
 - G10 - 47135, 47176, 47178 https://github.com/isel-leic-daw/2022-project-2022-g10
