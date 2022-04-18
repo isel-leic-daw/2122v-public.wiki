@@ -15,7 +15,7 @@ The format should be:
 - G08 - 45836, 46976, https://github.com/isel-leic-daw/2022-project-2022-g08.git
 - G09 - 47193 47256 https://github.com/isel-leic-daw/2022-project-2022-g09
 - G10 - 47135, 47176, 47178 https://github.com/isel-leic-daw/2022-project-2022-g10
-- G11 - available, edit with student numbers. After your repo is created, add the link to it.
+- G11 - 41481, 43590, 43873 - https://github.com/isel-leic-daw/2022-project-2022-g11
 - G12 - 46063, 46098, 46009; https://github.com/isel-leic-daw/2022-project-2022-g12
 - G13 - 41431 47576 47594 https://github.com/isel-leic-daw/2022-project-2022-g13
 - G14 - 47221, 47232, https://github.com/isel-leic-daw/2022-project-2022-g14
