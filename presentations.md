@@ -2,7 +2,7 @@
 
 ## Friday, June 17
 
-* 18:30 - 18:45: available, edit with group number
+* 18:30 - 18:45: G03
 
 * 18:45 - 19:00: available, edit with group number
 
