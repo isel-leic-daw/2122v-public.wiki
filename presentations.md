@@ -20,7 +20,7 @@
 
 * 20:45 - 21:00: available, edit with group number
 
-* 21:00 - 21:15: available, edit with group number
+* 21:00 - 21:15: G09
 
 * 21:30 - 21:45: available, edit with group number
 
