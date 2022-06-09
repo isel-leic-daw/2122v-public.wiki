@@ -16,7 +16,7 @@
 
 * 20:15 - 20:30: G02
 
-* 20:30 - 20:45: available, edit with group number
+* 20:30 - 20:45: G06
 
 * 20:45 - 21:00: available, edit with group number
 
