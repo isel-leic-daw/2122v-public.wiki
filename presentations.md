@@ -22,7 +22,7 @@
 
 * 21:00 - 21:15: G09
 
-* 21:30 - 21:45: available, edit with group number
+* 21:30 - 21:45: G13
 
 * 21:45 - 22:00: available, edit with group number
 
