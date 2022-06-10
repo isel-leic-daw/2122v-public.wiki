@@ -30,7 +30,7 @@
 
 * 22:15 - 22:30: G14
 
-* 22:30 - 22:45: available, edit with group number
+* 22:30 - 22:45: G15
 
 
 
