@@ -5,7 +5,7 @@
 * 16:00 - 16:45 - G05, 46039, 46061, 46086
 * 16:45 - 17:30 - available, edit with group and student numbers
 * 17:30 - 18:15 - available, edit with group and student numbers
-* 18:15 - 19:00 - available, edit with group and student numbers
+* 18:15 - 19:00 - G10, 47135, 47176, 47178
 
 * 19:30 - 20:15 - available, edit with group and student numbers
 * 20:15 - 21:00 - G03, 46432, 46033
