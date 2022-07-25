@@ -3,3 +3,5 @@
 [Groups](groups)
 
 [Presentation Schedule](presentations)
+
+[Discussion Schedule](discussions)
