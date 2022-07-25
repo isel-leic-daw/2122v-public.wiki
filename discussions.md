@@ -14,7 +14,7 @@
 
 ## Wednesday, July 27
 
-* 17:00 - 17:45 - available, edit with group and student numbers
+* 17:00 - 17:45 - G09, 47193, 47256
 * 17:45 - 18:30 - available, edit with group and student numbers
 * 18:30 - 19:15 - G11
 
