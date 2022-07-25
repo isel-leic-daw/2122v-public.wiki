@@ -3,7 +3,7 @@
 ## Tuesday, July 26
 
 * 16:00 - 16:45 - G05, 46039, 46061, 46086
-* 16:45 - 17:30 - available, edit with group and student numbers
+* 16:45 - 17:30 - G06, 47717, 47722
 * 17:30 - 18:15 - available, edit with group and student numbers
 * 18:15 - 19:00 - G10, 47135, 47176, 47178
 
