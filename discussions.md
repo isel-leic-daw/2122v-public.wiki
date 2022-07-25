@@ -8,7 +8,7 @@
 * 18:15 - 19:00 - available, edit with group and student numbers
 
 * 19:30 - 20:15 - available, edit with group and student numbers
-* 20:15 - 21:00 - G03,
+* 20:15 - 21:00 - G03, 46432, 46033
 * 21:00 - 21:45 - available, edit with group and student numbers
 * 21:45 - 22:30 - available, edit with group and student numbers
 
