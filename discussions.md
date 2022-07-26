@@ -10,7 +10,6 @@
 * 19:30 - 20:15 - G12, 46063, 46009, 46098
 * 20:15 - 21:00 - G03, 46432, 46033
 * 21:00 - 21:45 - G13, 41431, 47576, 47594
-* 21:45 - 22:30 - available, edit with group and student numbers
 
 ## Wednesday, July 27
 
